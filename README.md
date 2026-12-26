@@ -1,6 +1,6 @@
 # zora-player-seeds
 
-Pipeline de acuñado de semillas para el portal Magis de XuperTV, ejecutado en GitHub Actions.
+Pipeline de acuñado de semillas para el portal, ejecutado en GitHub Actions.
 
 ## Qué es
 
